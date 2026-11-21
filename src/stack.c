@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/21 18:16:34 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/21 18:39:42 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,8 +24,7 @@
 ** - Bu fonksiyonlar stack'i degistirmeli mi, sadece okumali mi?
 */
 
-
-t_stack		*stack_new(int value)
+t_stack	*stack_new(int value)
 {
 	t_stack	*node;
 
@@ -38,7 +37,7 @@ t_stack		*stack_new(int value)
 	return (node);
 }
 
-t_stack		*stack_last(t_stack *stack)
+t_stack	*stack_last(t_stack *stack)
 {
 	if (!stack)
 		return (NULL);
@@ -47,7 +46,7 @@ t_stack		*stack_last(t_stack *stack)
 	return (stack);
 }
 
-void		stack_add_back(t_stack **stack, t_stack *node)
+void	stack_add_back(t_stack **stack, t_stack *node)
 {
 	if (!stack || !node)
 		return ;
@@ -59,7 +58,7 @@ void		stack_add_back(t_stack **stack, t_stack *node)
 	stack_last(*stack)->next = node;
 }
 
-void		stack_free(t_stack **stack)
+void	stack_free(t_stack **stack)
 {
 	t_stack	*tmp;
 
@@ -72,4 +71,3 @@ void		stack_free(t_stack **stack)
 		*stack = tmp;
 	}
 }
-
