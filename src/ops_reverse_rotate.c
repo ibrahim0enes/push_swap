@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: ikisi birlikte (Gun 1).
+** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
 **
 ** Gorev: rra, rrb, rrr. Son eleman basa gecer.
 **

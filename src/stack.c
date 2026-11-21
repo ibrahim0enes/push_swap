@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: ikisi birlikte (Gun 1).
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev: push_swap.h'de sectiginiz yapiyi olusturan, sorgulayan ve
 ** serbest birakan yardimci fonksiyonlar.

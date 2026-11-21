@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: ikisi birlikte (Gun 1).
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev: pa, pb. Kaynak stack bossa hicbir sey yapmaz.
 **

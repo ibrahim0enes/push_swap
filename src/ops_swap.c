@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: ikisi birlikte (Gun 1).
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev: sa, sb, ss. Bir veya hic eleman yoksa hicbir sey yapmaz.
 **

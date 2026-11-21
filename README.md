@@ -71,6 +71,9 @@ ARG="4 67 3 87 23"; ./push_swap --complex $ARG | ./checker_linux $ARG
 - Claude was used to generate the empty project skeleton (folder layout,
   Makefile, file list with guiding questions) and the `tests/run_tests.sh`
   test script.
+- Claude also proposed the data structure layout in `include/push_swap.h`
+  (singly linked list with `value`/`index`, the `t_ps` context, function
+  names). We reviewed and adopted it, and can explain every field.
 - All parsing, stack, operation, disorder, benchmark and sorting code was
   written by us.
 - <!-- Başka nerede kullandıysanız buraya ekleyin. -->

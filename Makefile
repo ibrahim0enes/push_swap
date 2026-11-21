@@ -16,6 +16,7 @@ SRCS		= main.c \
 			  error.c \
 			  index.c \
 			  stack.c \
+			  ops_record.c \
 			  ops_swap.c \
 			  ops_push.c \
 			  ops_rotate.c \
