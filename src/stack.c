@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/21 16:44:58 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/21 16:59:11 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,4 +38,24 @@ t_stack		*stack_new(int value)
     return (NULL);
 }
 
+void		stack_add_back(t_stack **stack, t_stack *node)
+{
+    t_stack *tmp;
+
+    if (!*stack)
+    { 
+        *stack = new;  
+        return ;
+    }
+    
+    tmp = *stack;
+    while (tmp->next)
+        tmp = tmp->next;
+    tmp->next = new;
+}
+
+t_stack		*stack_last(t_stack *stack)
+{
+    
+}
 
