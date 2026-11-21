@@ -1,0 +1,33 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   parse.c                                            :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
+/*   Updated: 2026/11/21 09:20:00 by ibcolak          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+
+/*
+** Sahibi: Kisi A. Review: Kisi B.
+**
+** Gorev: argv'yi okuyup flag'leri ayirmak ve sayilarla stack a'yi kurmak.
+** Flag'ler: --simple, --medium, --complex, --adaptive, --bench.
+**
+** Bitti sayilir: gecerli her girdi dogru sirayla stack a'da, flag'ler
+** dogru okunuyor; gecersiz her girdide "Error\n" stderr'e gidiyor ve
+** sizinti yok.
+**
+** Kendinize sorun (testlerinizi de bunlardan yazin):
+** - Flag sayilardan once mi gelmek zorunda, araya karisabilir mi?
+** - Iki strateji flag'i birlikte gelirse? Taninmayan "--foo" gelirse?
+** - "3 2 1" tek arguman olarak gelirse kabul edecek misiniz?
+** - "+5", "-0", "007" gecerli mi?
+** - "2147483648", "-2147483649" nasil yakalaniyor? ft_atoi bunu yapar mi?
+** - "", " ", "-", "+", "1-2", "1 a" ne olmali?
+** - Subject ornegi: ./push_swap --simple 3 2 3 -> Error
+*/
