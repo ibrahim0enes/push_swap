@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi A. Review: Kisi B.
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev: hata durumunda "Error\n" yazip temiz cikmak, normal cikista
 ** butun bellegi serbest birakmak.

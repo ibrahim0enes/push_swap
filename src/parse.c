@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi A. Review: Kisi B.
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev: argv'yi okuyup flag'leri ayirmak ve sayilarla stack a'yi kurmak.
 ** Flag'ler: --simple, --medium, --complex, --adaptive, --bench.

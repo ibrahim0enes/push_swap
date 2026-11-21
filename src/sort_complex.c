@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi A. Review: Kisi B.
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev: --complex, O(n log n) sinifinda bir strateji.
 ** Subject'in ornekleri: radix (LSD/MSD), iki stack'le merge sort,

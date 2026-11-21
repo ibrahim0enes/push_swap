@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi A. Review: Kisi B.
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev: --medium, O(n sqrt n) sinifinda bir strateji.
 ** Subject'in ornekleri: sqrt(n) parcaya bolen chunk sort, blok tabanli

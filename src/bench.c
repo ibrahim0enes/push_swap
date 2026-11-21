@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi B. Review: Kisi A.
+** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
 **
 ** Gorev: --bench varsa, siralamadan SONRA stderr'e rapor yazmak:
 ** - disorder, yuzde olarak iki ondalikla

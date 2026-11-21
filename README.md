@@ -55,8 +55,8 @@ ARG="4 67 3 87 23"; ./push_swap --complex $ARG | ./checker_linux $ARG
 
 | Part | Owner |
 | --- | --- |
-| | <person A login> |
-| | <person B login> |
+| Parsing, error handling, index, complex, medium | ibcolak |
+| Disorder, strategy selection, simple, bench, adaptive, Makefile, tests | mural |
 | Core stack and operations | both |
 
 ## Resources

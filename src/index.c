@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi A. Review: Kisi B.
+** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
 **
 ** Gorev (istege bagli): her sayiya siralamadaki yerini (0..n-1) vermek.
 **

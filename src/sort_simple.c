@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi B. Review: Kisi A.
+** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
 **
 ** Gorev: --simple, O(n^2) sinifinda bir strateji.
 ** Subject'in ornekleri: insertion, selection, bubble sort uyarlamasi,

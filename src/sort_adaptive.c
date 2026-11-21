@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi B. Review: Kisi A.
+** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
 **
 ** Gorev: --adaptive (varsayilan). Disorder'a gore farkli ic yontem secen,
 ** tasarimi tamamen size ait strateji. Subject'in zorunlu hedefleri:

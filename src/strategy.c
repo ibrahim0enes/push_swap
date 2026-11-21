@@ -13,7 +13,7 @@
 #include "push_swap.h"
 
 /*
-** Sahibi: Kisi B. Review: Kisi A.
+** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
 **
 ** Gorev: hangi stratejinin calisacagina karar vermek ve onu cagirmak.
 ** Flag yoksa --adaptive. Subject: her flag her girdi boyutunda ve her
