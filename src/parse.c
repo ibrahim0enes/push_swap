@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/23 05:13:44 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/23 05:20:56 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,5 +47,29 @@ static int	is_number(char *s)
 			return (0);
 		i++;
 	}
+	return (1);
+}
+
+static int	to_int(char *s, int *out)
+{
+	long	res;
+	int		sign;
+
+	res = 0;
+	sign = 1;
+	if (*s == '+' || *s == '-')
+	{
+		if (*s == '-')
+			sign = -1;
+		s++;
+	}
+	while (*s)
+	{
+		res = res * 10 + (*s - '0');
+		if (sign * res > 2147483647 || sign * res < -2147483648)
+			return (0);
+		s++;
+	}
+	*out = (int)(sign * res);
 	return (1);
 }
