@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/21 09:20:00 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/23 05:13:44 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,3 +31,21 @@
 ** - "", " ", "-", "+", "1-2", "1 a" ne olmali?
 ** - Subject ornegi: ./push_swap --simple 3 2 3 -> Error
 */
+
+static int	is_number(char *s)
+{
+	int	i;
+
+	i = 0;
+	if (s[i] == '+' || s[i] == '-')
+		i++;
+	if (!ft_isdigit(s[i]))
+		return (0);
+	while (s[i])
+	{
+		if (!ft_isdigit(s[i]))
+			return (0);
+		i++;
+	}
+	return (1);
+}
