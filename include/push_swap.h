@@ -102,6 +102,7 @@ t_stack		*stack_last(t_stack *stack);
 void		stack_free(t_stack **stack);
 
 /* ops_record.c (mural) */
+char		*op_name(t_op op);
 void		op_record(t_ps *ps, t_op op);
 
 /* ops_swap.c, ops_push.c (ibcolak) */
