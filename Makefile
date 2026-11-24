@@ -13,6 +13,7 @@ HEADER		= include/push_swap.h
 
 SRCS		= main.c \
 			  parse.c \
+			  flags.c \
 			  error.c \
 			  index.c \
 			  stack.c \

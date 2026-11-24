@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/21 09:20:00 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/24 11:03:24 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,6 +92,8 @@ void		parse_args(t_ps *ps, int argc, char **argv);
 void		error_exit(t_ps *ps);
 void		free_all(t_ps *ps);
 void		assign_index(t_ps *ps);
+int			read_flags(t_ps *ps, int argc, char **argv);
+void		free_split(char **arr);
 
 /* stack.c (ibcolak) */
 t_stack		*stack_new(int value);
