@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/23 04:36:46 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/24 10:27:34 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,4 +34,16 @@ void		error_exit(t_ps *ps)
     free_all(ps);
     write(2, "Error\n", 6);
     exit(1);
+}
+
+void	free_split(char **arr)
+{
+	int	i;
+
+	if (!arr)
+		return ;
+	i = 0;
+	while (arr[i])
+		free(arr[i++]);
+	free(arr);
 }

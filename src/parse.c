@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/23 05:20:56 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/24 10:27:47 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,4 +72,49 @@ static int	to_int(char *s, int *out)
 	}
 	*out = (int)(sign * res);
 	return (1);
+}
+
+static int	add_word(t_ps *ps, char *word)
+{
+	int		n;
+	t_stack	*node;
+
+	if (!is_number(word) || !to_int(word, &n) || has_dup(ps->a, n))
+		return (0);
+	node = stack_new(n);
+	if (!node)
+		return (0);
+	stack_add_back(&ps->a, node);
+	ps->size_a++;
+	return (1);
+}
+
+void	parse_args(t_ps *ps, int argc, char **argv)
+{
+	char	**words;
+	int		i;
+	int		j;
+
+	i = read_flags(ps, argc, argv);
+	while (i < argc)
+	{
+		words = ft_split(argv[i], ' ');
+		if (!words || !words[0])
+		{
+			free_split(words);
+			error_exit(ps);
+		}
+		j = 0;
+		while (words[j])
+		{
+			if (!add_word(ps, words[j++]))
+			{
+				free_split(words);
+				error_exit(ps);
+			}
+		}
+		free_split(words);
+		i++;
+	}
+	ps->size = ps->size_a;
 }
