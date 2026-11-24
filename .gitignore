@@ -1,0 +1,5 @@
+
+# gecici testler
+parse_test
+stack_test
+tests/*_main.c

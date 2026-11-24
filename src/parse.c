@@ -6,7 +6,7 @@
 /*   By: ibcolak <ibcolak@42.student.tr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 09:20:00 by ibcolak           #+#    #+#             */
-/*   Updated: 2026/11/24 10:27:47 by ibcolak          ###   ########.fr       */
+/*   Updated: 2026/11/24 11:09:57 by ibcolak          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,6 +74,17 @@ static int	to_int(char *s, int *out)
 	return (1);
 }
 
+static int	has_dup(t_stack *a, int n)
+{
+	while (a)
+	{
+		if (a->value == n)
+			return (1);
+		a = a->next;
+	}
+	return (0);
+}
+
 static int	add_word(t_ps *ps, char *word)
 {
 	int		n;
@@ -86,6 +97,7 @@ static int	add_word(t_ps *ps, char *word)
 		return (0);
 	stack_add_back(&ps->a, node);
 	ps->size_a++;
+	ps->size++;
 	return (1);
 }
 
@@ -116,5 +128,4 @@ void	parse_args(t_ps *ps, int argc, char **argv)
 		free_split(words);
 		i++;
 	}
-	ps->size = ps->size_a;
 }

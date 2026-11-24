@@ -23,17 +23,17 @@
 ** - valgrind --leak-check=full ./push_swap 1 2 a ciktisi temiz mi?
 */
 
-void		free_all(t_ps *ps)
+void	free_all(t_ps *ps)
 {
-    stack_free(&ps->a);
-    stack_free(&ps->b);
+	stack_free(&ps->a);
+	stack_free(&ps->b);
 }
 
-void		error_exit(t_ps *ps)
+void	error_exit(t_ps *ps)
 {
-    free_all(ps);
-    write(2, "Error\n", 6);
-    exit(1);
+	free_all(ps);
+	write(2, "Error\n", 6);
+	exit(1);
 }
 
 void	free_split(char **arr)
