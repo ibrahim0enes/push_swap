@@ -50,10 +50,9 @@ Flags must come before the numbers. `--bench` can be combined with one strategy 
 ```bash
 ARG="4 67 3 87 23"; ./push_swap $ARG | ./checker_linux $ARG
 ARG=$(shuf -i 0-10000 -n 500 | tr '\n' ' '); ./push_swap $ARG | wc -l
-./tests/run_tests.sh ./checker_linux 20
 ```
 
-`tests/run_tests.sh` checks error cases, silent cases, the `--bench` output channel, every strategy at 3/5/100/500 numbers with the checker, near-sorted input and valgrind.
+We tested with our own script (kept outside this repository): Makefile rules and relink, norminette, 26 error inputs, silent cases, every permutation of 2 to 5 numbers with every flag, random input of 10/100/500 numbers including negatives, near-sorted input, the `--bench` report, valgrind on success and error paths, and speed.
 
 ### Input rules
 
@@ -160,7 +159,7 @@ With the default strategy, 100 numbers stay below 1500 and 500 numbers stay belo
 | Complex | `sort_complex.c` | ibcolak |
 | Bench report | `bench.c` | mural |
 | Program flow | `main.c` | mural |
-| Tests, README | `tests/`, `README.md` | both |
+| Tests, README | test script, `README.md` | both |
 
 Every change went through a pull request and was reviewed by the other member. Both of us can explain every file.
 
@@ -175,7 +174,7 @@ Every change went through a pull request and was reviewed by the other member. B
 
 We used Claude (Anthropic) as a tutor and reviewer:
 
-- **Project setup:** generated the empty file skeleton with guiding questions, the Makefile, the test script `tests/run_tests.sh` and a first draft of this README. The layout of `push_swap.h` was proposed by the AI; we discussed it and adopted it.
+- **Project setup:** generated the empty file skeleton with guiding questions, the Makefile, the first test script and a first draft of this README. The layout of `push_swap.h` was proposed by the AI; we discussed it and adopted it.
 - **Learning:** explained concepts in plain language before we coded them: pointer-to-pointer for list heads, overflow detection, disorder, radix on bits, chunk sizes and complexity arguments.
 - **Review:** pointed out bugs in our own code (use-after-free in list freeing, wrong size updates, missing single-node checks, a declaration order that fails with gcc) without rewriting the code for us.
 - **Testing:** helped interpret checker, valgrind and norminette output.
