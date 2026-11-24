@@ -42,7 +42,7 @@ bench() {
 	for ((i = 0; i < RUNS; i++)); do
 		if [ "$gen" = near ]; then arg=$(near_sorted "$n" 3); else arg=$(rand_list "$n"); fi
 		out=$($PS $flag $arg 2>/dev/null)
-		res=$(printf "%s" "$out" | $CHECKER $arg)
+		res=$(if [ -n "$out" ]; then printf "%s\n" "$out"; fi | $CHECKER $arg)
 		ops=$(printf "%s" "$out" | grep -c .)
 		if [ -n "$out" ] && printf "%s\n" "$out" | grep -Eqv "$VALID_OPS"; then bad=$((bad + 1)); fi
 		[ "$res" != "OK" ] && ko=$((ko + 1))
