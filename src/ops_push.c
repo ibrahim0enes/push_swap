@@ -21,7 +21,7 @@
 ** - Push'tan sonra iki stack'in boyutu ve (varsa) index bilgileri dogru mu?
 */
 
-void	static	push_top(t_stack **from, t_stack **to)
+static void	push_top(t_stack **from, t_stack **to)
 {
 	t_stack	*top;
 
