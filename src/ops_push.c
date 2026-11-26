@@ -12,15 +12,6 @@
 
 #include "push_swap.h"
 
-/*
-** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
-**
-** Gorev: pa, pb. Kaynak stack bossa hicbir sey yapmaz.
-**
-** Kendinize sorun:
-** - Push'tan sonra iki stack'in boyutu ve (varsa) index bilgileri dogru mu?
-*/
-
 static void	push_top(t_stack **from, t_stack **to)
 {
 	t_stack	*top;

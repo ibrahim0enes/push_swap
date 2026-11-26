@@ -12,18 +12,6 @@
 
 #include "push_swap.h"
 
-/*
-** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
-**
-** Gorev: push_swap.h'de sectiginiz yapiyi olusturan, sorgulayan ve
-** serbest birakan yardimci fonksiyonlar.
-**
-** Kendinize sorun:
-** - Algoritmalar hangi sorulari soracak? (en kucuk nerede, sirali mi,
-**   kac eleman var, su eleman kacinci sirada...)
-** - Bu fonksiyonlar stack'i degistirmeli mi, sadece okumali mi?
-*/
-
 t_stack	*stack_new(int value)
 {
 	t_stack	*node;

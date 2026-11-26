@@ -12,27 +12,6 @@
 
 #include "push_swap.h"
 
-/*
-** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
-**
-** Gorev: --adaptive (varsayilan). Disorder'a gore farkli ic yontem secen,
-** tasarimi tamamen size ait strateji. Subject'in zorunlu hedefleri:
-** - disorder < 0.2          -> yontem O(n^2)
-** - 0.2 <= disorder < 0.5   -> yontem O(n sqrt n)
-** - disorder >= 0.5         -> yontem O(n log n)
-**
-** README'de yazmaniz gerekenler: esiklerin gerekcesi, her rejimde
-** kullanilan teknik, zaman ve alan icin kisa ust sinir argumani.
-**
-** Kendinize sorun:
-** - Neredeyse sirali bir girdide (disorder 0.05) en az operasyon
-**   hangi fikirle gelir? Zaten dogru sirada olan elemanlari korumak?
-** - Simple, medium, complex fonksiyonlarini aynen mi cagiracaksiniz,
-**   yoksa adaptive icin ozel yontemler mi yazacaksiniz?
-** - Rastgele girdinin disorder'i yaklasik kac? Degerlendirmede hangi
-**   rejim en cok calisacak?
-*/
-
 void	sort_adaptive(t_ps *ps)
 {
 	if (ps->size <= 5 || ps->disorder < 0.2)

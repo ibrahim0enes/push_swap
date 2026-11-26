@@ -12,15 +12,6 @@
 
 #include "push_swap.h"
 
-/*
-** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
-**
-** Gorev: ra, rb, rr. Ilk eleman sona gecer.
-**
-** Kendinize sorun:
-** - Tek elemanli veya bos stack'te ne olmali?
-*/
-
 static void	rotate(t_stack **stack)
 {
 	t_stack	*first;

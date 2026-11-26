@@ -12,17 +12,6 @@
 
 #include "push_swap.h"
 
-/*
-** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
-**
-** Gorev (istege bagli): her sayiya siralamadaki yerini (0..n-1) vermek.
-**
-** Kendinize sorun:
-** - Algoritmaniz gercek degerlerle mi, sirayla mi daha kolay calisiyor?
-** - Negatif sayilar ve buyuk araliklar sizin icin sorun mu?
-** Algoritmaniz buna ihtiyac duymuyorsa bu dosyayi silin.
-*/
-
 void	assign_index(t_ps *ps)
 {
 	t_stack	*cur;

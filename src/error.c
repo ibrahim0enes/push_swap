@@ -12,17 +12,6 @@
 
 #include "push_swap.h"
 
-/*
-** Sahibi: ibcolak (Kisi A). Review: mural (Kisi B).
-**
-** Gorev: hata durumunda "Error\n" yazip temiz cikmak, normal cikista
-** butun bellegi serbest birakmak.
-**
-** Kendinize sorun:
-** - Hata hangi anlarda olusabilir ve o anda neler malloc edilmis olur?
-** - valgrind --leak-check=full ./push_swap 1 2 a ciktisi temiz mi?
-*/
-
 void	free_all(t_ps *ps)
 {
 	stack_free(&ps->a);

@@ -12,16 +12,6 @@
 
 #include "push_swap.h"
 
-/*
-** Sahibi: mural (Kisi B). Review: ibcolak (Kisi A).
-**
-** Gorev: rra, rrb, rrr. Son eleman basa gecer.
-**
-** Kendinize sorun:
-** - Sectiginiz yapida "son eleman"a ulasmak kac adim suruyor?
-**   Buyuk siralamada bu operasyon cok cagrilacak.
-*/
-
 static void	reverse_rotate(t_stack **stack)
 {
 	t_stack	*prev;
